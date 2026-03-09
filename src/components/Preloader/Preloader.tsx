@@ -26,12 +26,19 @@ export const Preloader = () => {
         visible: {
             opacity: 1,
             y: 0,
-            transition: { duration: 0.5, ease: "easeOut" }
+            transition: {
+                duration: 0.5,
+                ease: "easeOut" as any
+            }
         },
         glitch: {
             x: [0, -2, 2, -2, 2, 0],
             filter: ["none", "hue-rotate(90deg)", "hue-rotate(-90deg)", "none"],
-            transition: { duration: 0.2, repeat: Infinity, repeatType: "mirror" as const }
+            transition: {
+                duration: 0.2,
+                repeat: Infinity,
+                repeatType: "mirror" as const
+            }
         }
     };
 
